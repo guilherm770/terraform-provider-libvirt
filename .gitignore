@@ -1,0 +1,71 @@
+# --- Go ---
+# Binaries
+terraform-provider-libvirt
+*.exe
+*.test
+/bin
+/pkg
+
+# Go modules
+/vendor
+/go.sum
+
+# Dependency directories
+/modules
+/plugins
+
+# Go workspace files
+*.work
+
+# --- Terraform ---
+# Local .terraform directories
+**/.terraform/*
+!.terraform/plugins
+
+# .tfstate files
+*.tfstate
+*.tfstate.*
+
+# Crash log files
+crash.log
+
+# Exclude all .tfvars files (often contain sensitive data)
+*.tfvars
+*.tfvars.json
+
+# Ignore override files
+*_override.tf
+*_override.tf.json
+
+# Include override files you might wish to add
+!*_override.tf
+
+# Ignore CLI configuration files
+.terraformrc
+terraform.rc
+
+# --- General ---
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Editor directories and files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Build artifacts
+/build
+/dist
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Example-specific ignores (preserve example code)
+!/terraform-provider-libvirt/examples/**/*.tf
